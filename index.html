@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PlaybX Store</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#050814;
+    color:#e5e7eb;
+    overflow-x:hidden;
+}
+
+.bg{
+    position:fixed;
+    inset:0;
+    background: radial-gradient(circle at top, #0b1220, #050814, #020617);
+    z-index:-1;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+    background:rgba(255,255,255,0.03);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+#glitch-text{
+    font-size:56px;
+    color:#93c5fd;
+    letter-spacing:2px;
+}
+
+.intro{
+    text-align:center;
+    padding:25px;
+    color:#94a3b8;
+}
+
+.intro h2{
+    color:#93c5fd;
+}
+
+.container{
+    width:92%;
+    max-width:1200px;
+    margin:auto;
+    padding-bottom:50px;
+}
+
+.category{
+    margin-top:40px;
+}
+
+.category h2{
+    color:#93c5fd;
+    border-left:3px solid rgba(147,197,253,0.5);
+    padding-left:10px;
+    margin-bottom:15px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:14px;
+}
+
+.card{
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:14px;
+    padding:18px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    border-color:rgba(147,197,253,0.5);
+}
+
+.card h3{
+    color:#bfdbfe;
+    margin-bottom:6px;
+}
+
+.card p{
+    color:#94a3b8;
+    font-size:13px;
+}
+
+.buy-btn{
+    margin-top:10px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.buy-btn:hover{
+    transform:scale(1.05);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-top:50px;
+}
+
+.stat{
+    text-align:center;
+    padding:18px;
+    border-radius:14px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.stat h1{
+    color:#93c5fd;
+}
+
+.ai{
+    margin-top:60px;
+    padding:20px;
+    border-radius:14px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.ai h3{
+    color:#93c5fd;
+}
+
+.ai input{
+    width:100%;
+    margin-top:10px;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.1);
+    background:#050814;
+    color:white;
+}
+
+.ai button{
+    margin-top:10px;
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+
+#resp{
+    margin-top:10px;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+.why{
+    margin-top:60px;
+}
+
+.why h2{
+    text-align:center;
+    color:#93c5fd;
+    margin-bottom:20px;
+}
+
+.why-box{
+    margin-top:12px;
+    padding:20px;
+    border-radius:14px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid rgba(255,255,255,0.08);
+    text-align:center;
+}
+
+.why-box h3{
+    color:#bfdbfe;
+}
+
+.why-box p{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#64748b;
+    margin-top:40px;
+    border-top:1px solid rgba(255,255,255,0.08);
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<header>
+    <h1 id="glitch-text"></h1>
+</header>
+
+<div class="intro">
+    <h2>Bem-vindo à PlaybX</h2>
+    <p>+ de 1 ano no mercado com uma loja renovada e otimizada.</p>
+</div>
+
+<div class="container">
+
+<div class="category">
+<h2>Android</h2>
+<div class="products">
+<div class="card"><h3>Pack PlaybX Android</h3><p>Performance máxima.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>FFH4X Android</h3><p>Fluidez no jogo.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>Drip Android</h3><p>Cliente leve.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>Holograma Android</h3><p>Visual futurista.</p><button class="buy-btn">Comprar</button></div>
+</div>
+</div>
+
+<div class="category">
+<h2>iOS</h2>
+<div class="products">
+<div class="card"><h3>Full Proxy iOS</h3><p>Conexão estável.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>Fluorite iOS</h3><p>Segurança premium.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>FFH4X iOS</h3><p>Performance avançada.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>PlaybX Auxílio iOS</h3><p>Suporte otimizado.</p><button class="buy-btn">Comprar</button></div>
+</div>
+</div>
+
+<div class="category">
+<h2>Emulador</h2>
+<div class="products">
+<div class="card"><h3>PlaybX External</h3><p>FPS otimizado.</p><button class="buy-btn">Comprar</button></div>
+<div class="card"><h3>PlaybX Internal</h3><p>Integração avançada.</p><button class="buy-btn">Comprar</button></div>
+</div>
+</div>
+
+<div class="stats">
+<div class="stat">
+<h1>3000</h1>
+<p>Clientes</p>
+</div>
+
+<div class="stat">
+<h1>15</h1>
+<p>Produtos</p>
+</div>
+</div>
+
+<div class="ai">
+<h3>Suporte PlaybX IA</h3>
+<input id="msg" placeholder="Pergunte algo...">
+<button onclick="ask()">Perguntar</button>
+<p id="resp"></p>
+</div>
+
+<div class="why">
+<h2>Por que escolher a PlaybX?</h2>
+
+<div class="why-box">
+<h3>Segurança</h3>
+<p>Sistema estável e confiável.</p>
+</div>
+
+<div class="why-box">
+<h3>Performance</h3>
+<p>Rápido em qualquer dispositivo.</p>
+</div>
+
+<div class="why-box">
+<h3>Interface moderna</h3>
+<p>Design limpo e agradável.</p>
+</div>
+
+<div class="why-box">
+<h3>Preço acessível</h3>
+<p>Melhor custo-benefício.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+PlaybX © 2026 • Jordanffz
+</footer>
+
+<script>
+const text = "PlaybX Store";
+const el = document.getElementById("glitch-text");
+const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*";
+let i = 0;
+
+function glitch(){
+    let output = "";
+
+    for(let j = 0; j < text.length; j++){
+        if(j < i){
+            output += text[j];
+        }else{
+            output += chars[Math.floor(Math.random()*chars.length)];
+        }
+    }
+
+    el.innerText = output;
+
+    if(i <= text.length){
+        i++;
+        setTimeout(glitch, 70);
+    }else{
+        el.innerText = text;
+    }
+}
+
+glitch();
+
+function ask(){
+    let msg = document.getElementById("msg").value.toLowerCase();
+    let r = document.getElementById("resp");
+
+    if(msg.includes("pc")) r.innerText = "Funciona no PC.";
+    else if(msg.includes("mobile")) r.innerText = "Funciona no mobile.";
+    else if(msg.includes("seguro")) r.innerText = "Sim, sistema seguro.";
+    else r.innerText = "Veja os produtos acima.";
+}
+
+// REDIRECIONAR BOTÕES
+document.querySelectorAll(".buy-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+        window.location.href = "https://discord.gg/J9T4DfYbR9";
+    });
+});
+</script>
+
+</body>
+</html>
